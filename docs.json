@@ -148,5 +148,11 @@
   "feedback": {
     "thumbsRating": true,
     "suggestEdit": true
-  }
+  },
+  "redirects": [
+    {
+      "source": "/guides/storage",
+      "destination": "/cli/buckets"
+    }
+  ]
 }
